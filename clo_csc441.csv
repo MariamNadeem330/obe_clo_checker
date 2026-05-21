@@ -1,0 +1,6 @@
+CLO,Unit,Bloom,Description CLO-1,1,Understanding,Summarize theoretical concepts of compilers
+CLO-2,2-5,Understanding,Explain the phases required for construction of a compiler
+CLO-3,6-7,Applying,Perform memory management, code generation and optimization phases
+CLO-4,2-4,Applying,Implement lexical, syntax, and semantic analyzer 
+CLO-5,2-8,Creating,Develop a mini
+compiler for a language
